@@ -1,0 +1,9 @@
+flask
+flask-cors
+requests
+chromadb
+pypdf
+
+# Optional: only needed for voice/audio upload support
+# Requires ffmpeg installed on your system first
+# faster-whisper
